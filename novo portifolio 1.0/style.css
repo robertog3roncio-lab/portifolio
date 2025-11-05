@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+--primario: #FF8C00;
+--segundaria: #FF0000;
+--escuro: #8B4513;
+--maisescuro: #0a0f1c;
+--claro: #e2e8f0;
+--vidro: rgba(255, 255, 255, 0.1);
+}
+body {
+    background-color: #a9a9a9;
+    color: #e2e8f0;
+}
+
+.navegador{
+    position: fixed;
+    top: 0;
+    background: rgba(15, 23, 42, 0.8);
+    width: 100%;
+    z-index: 100;
+    padding: 1.5rem;
+
+}
+.menu{
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+    justify-content: center;
+}
+.menu-link{
+   text-decoration: none;
+    color:aliceblue; 
+    font-weight: 500;
+    position: relative;
+    padding: 0.5rem 0;
+
+}
+
+.menu-link::after{
+    content: '';
+    height: 2px;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(99deg, var(--primario), var(--segundaria));
+    transition: width 0.5s ease;
+}
+
+.menu-link:hover::after{
+    width: 100%;
+}
+
+.cabecalho{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; 
+}
+
+
+
+.foto-perfil{
+ width: 230px;
+ height: auto; 
+ box-shadow: 0 0 20px rgba(79, 70, 229, 0.4);
+ border-radius: 50%;
+ border: 4px solid var(--vidro); 
+ margin: 0 auto;
+ animation: flutuar 6s ease-in-out infinite;
+ 
+}
+
+h1{
+    font-size: 2.0rem;
+    color: #FF8C00;
+    font-weight: bolder;
+}
+
+.sobre{
+padding: 6rem 2rem;
+}
+
+.sobre-titulor{
+   font-size: 3rem;
+   color:#FF8C00;
+   text-align: center;
+}
+
+.sobre-mim{
+   padding: 2rem;
+   max-width: 600px;
+   margin: 0 auto;
+   border-radius: 16px;
+   border: 1px solid var(--vidro);
+   backdrop-filter: blur(10px);
+   background-color: rgba(255, 255, 255, 0.05)
+
+}
+
+.Games/*projetos*/{
+  padding: 6rem 2rem;
+
+}
+
+.Games-titulo/* projeto titulo */{
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+
+}
+
+.projetos-dos-jogos:hover{
+   box-shadow: 0 10px 20px rgba(253, 136, 2, 0.2);
+   transform: translateY(-5px) scale(1.10);
+
+
+}
+
+.jogos-caixa/* projeto caixa */{
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+   gap: 2rem;
+   max-width: 1200px;
+   margin: 0 auto;
+
+}
+
+.projetos-dos-jogos/* projeto card*/{
+   background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  backdrop-filter: blur(5px);
+  border: 1px solid var(--vidro);
+  overflow: hidden;
+  transition: all 0.5s ease;
+  cursor: pointer;
+
+}
+
+.informacao-dos-jogos/* info projeto*/{
+   margin-bottom:5px;
+
+}
+
+.paragrafo-projeto{
+   color: rgba(226, 232, 240, 0.8);
+   line-height: 1.25rem;
+
+
+}
+
+.projeto-imagem{
+ height: 200px;
+ width: 100%;
+ object-fit: cover;
+
+}
+
+.Contato{
+    padding: 6rem 2rem;
+}
+.Contato-titulo{
+    text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+.formulario-Contato{
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px); 
+    padding: 2rem;
+    border: 1px solid var(--vidro); 
+    border-radius: 16px; 
+
+}
+.nome-form/*leva a mesma caraqueteristica que o grupo form*/{
+    margin-bottom: 1.5rem;
+}
+.campo-form{
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    color: var(--claro);
+    border: 1px solid var(--vidro);
+    
+}
+.grupo-form{
+    margin-bottom: 1.5rem;
+}
+.text-form/* vai levar tudo que o campo form leva*/{
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    color: var(--claro);
+    
+}
+
+.campo-form:focus{
+    border-color: var(--segundaria);
+    box-shadow: 0 0 10px rgba(243, 131, 4, 0.863);
+}
+
+.text-form:focus{
+  border-color: var(--segundaria);
+    box-shadow: 0 0 10px rgba(243, 131, 4, 0.863);  
+}
+
+.botao-form {
+    color: var(--claro);
+    background: linear-gradient(45deg, var(--maisescuro), var(--escuro));
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: all 0.5 ease;   
+}
+
+.botao-form:hover {
+   transform: translateY(-4px);
+   box-shadow: 0 5px rgba(243, 131, 4, 0.863); 
+}
+
+.particula{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  opacity: 0.5;
+  background: radial-gradient( circle at 10% 20%, var(--primario) 0%, transparent 20%), 
+  radial-gradient( circle at 90% 80%, var(--segundaria) 0%, transparent 20%), var(--escuro);
+
+}
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-20px);
+    }
+}

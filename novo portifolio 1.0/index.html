@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="particula"></div>
+
+ <nav class="navegador">
+<ul class="menu">
+    <li>
+        <a href="#Inicio" class="menu-link">Inicio</a>
+    </li>
+     <li>
+        <a href="#sobre" class="menu-link">Sobre</a>
+    </li>
+     <li>
+        <a href="#Games" class="menu-link">Games</a>
+    </li>
+     <li>
+        <a href="#Contato" class="menu-link">Contato</a>
+    </li>    
+</ul>    
+</nav> 
+<main id="Inicio" class="cabecalho">
+<div> <img src="./img/MINHA FOTO.jpeg" alt="foto de roberto geroncio" class="foto-perfil">
+    <h1>Roberto Geroncio</h1>
+    <p>Desenvolvedor front-end e back-end</p></div>
+</main>
+
+<section id="sobre" class="sobre">
+    <h2 class="sobre-titulor">sobre mim</h2>
+    <div class="sobre-mim">
+        <p class="sobre-mim-do-paragrafo">
+           ola, me chamo roberto geroncio, Sou apaixonado por tecnologia desde cedo, principalmente por jogos, que despertaram meu interesse em entender como sistemas e programas são criados. Hoje estou direcionando esse interesse para a área de desenvolvimento, estudando HTML, CSS e JavaScript, além de iniciar meus estudos em Node.js para backend. Hoje vou falar um pouco do que eu realmente sou apaixonado, GAMES.
+        </p>
+    </div>
+</section>
+<selection id="Games" class="Games">
+    <h3 class="Games-titulo">Games</h3>
+    <div class="jogos-caixa">
+        <div class="projetos-dos-jogos">
+            <img src="img/red-dead-redemtion-2-a7dtxihomkw0nw0l.jpg" alt="projeto 1" class="projeto-imagem">
+            <h3 class="informacao-dos-jogos">Red dead redemtion 2</h3>
+            <p class="paragrafo-projeto">Esse jogo mudou minha concepção de tudo, ambiente o clima a historia de lonje o melhor jogo que eu joguei na minha vida, na pele de Arthur Morgan vivi uma historia de superação e uma vida cheia de escolhas. Isso é a monalisa dos games. </p>
+        </div>
+
+         <div class="projetos-dos-jogos">
+            <img src="img/1133634-marvel-rivals-notre-avis-sur-le-jeu-video-en-6v6-desormais-disponible.jpg" alt="projeto 1" class="projeto-imagem">
+            <h3 class="informacao-dos-jogos">Marvel rivals</h3>
+            <p class="paragrafo-projeto">o jogo que me tira do serio em 2 segundos, que me faz questiona se vale a pena jogar ainda, e adivinha eu continuo jogando kkk mas e muito divertido, tirando o fato que sou pessimo nele.</p>
+        </div>
+
+      <div class="projetos-dos-jogos">
+            <img src="img/97e9f5fa6e50c185d249956c6f198a2652a9217e69a59ecd.avif" alt="projeto 1" class="projeto-imagem">
+            <h3 class="informacao-dos-jogos">Marvel homem aranha</h3>
+            <p class="paragrafo-projeto">Um dos meus herois favoritos o cabeça de teia, esse jogo tem muita ação e me predeu muito no seu web swing, A melhor mecanica de games que ja crianram, com uma historia de se arrepiar. Marvel spider-man consegui trazer aquele ar de nostagil para a galera que ler quadrinho.</p>
+        </div> 
+        
+    </div>
+</selection>
+
+<section id="Contato" class="Contato">
+    <h4 class="Contato-titulo">Contato</h4>
+    <form class="formulario-Contato" id="formulario" onsubmit="eviarWhats(event)">
+    <div class="nome-form">
+        <input placeholder="nome" class="campo-form" id="nome">
+    </div>
+    <div class="grupo-form">
+        <textarea class="text-form" placeholder="digite sua mensagem" rows="7" id="mensagem"></textarea>
+    </div>
+    <button type="submit" class="botao-form">Enviar whatsapp</button>
+    </form>
+  </section>
+  <script>
+
+    function eviarWhats(event){
+        event.preventDefault()
+    const nome = document.getElementById('nome').value;
+    const mensagem = document.getElementById('mensagem').value;
+    const telefone = '5581984681862'
+
+    const texto = `oi, tudo bem? me chamo ${nome}, ${mensagem}`
+    const msgFormatada = encodeURIComponent(texto)
+    
+    const url = `https://wa.me/${telefone}?text=${msgFormatada}`
+
+    window.open(url, '_blank')
+    }
+  </script>
+
+</body>
+</html>
